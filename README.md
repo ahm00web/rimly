@@ -23,7 +23,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. The database `rimly.db` is created on the first start, together with sample ads. To start from scratch, stop the server and delete `rimly.db` and the `uploads` folder.
+Open http://localhost:5173. The database `rimly.db` is created on the first start, together with sample ads.
 
 The app is in Bosnian. The ENG button in the header switches it to English.
 
