@@ -15,11 +15,10 @@ How one tyre moves through the app:
 3. **Second use:** a tyre that is not for the road is given away for a planter, a swing, garage protection, training or recycling (`/stare-gume`).
 4. **Buying:** only tyres that are allowed on the road are for sale, plus wheels and hubcaps.
 
-## Running it
-
-You need [Node.js](https://nodejs.org) 22.22 or newer.
+## Running it 
 
 ```
+terminal
 npm install
 npm run dev
 ```
